@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="900dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="50dp"
+    android:background="@drawable/dialog_background">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="테이블 번호 선택"
+        android:textSize="60sp"
+        android:gravity="center"
+        android:fontFamily="@font/nanum_gothic_extra_bold"
+        android:layout_marginBottom="50dp"/>
+
+    <GridLayout
+        android:id="@+id/tableGridLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:rowCount="3"
+        android:layout_gravity="center"/>
+
+    <Button
+        android:id="@+id/btnCancel"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:text="취소"
+        android:textSize="40sp"
+        android:layout_marginTop="50dp"
+        android:fontFamily="@font/nanum_gothic_extra_bold"/>
+</LinearLayout>

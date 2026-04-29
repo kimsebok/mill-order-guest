@@ -1,0 +1,167 @@
+{
+  "1_TABLE_ORDERED": {
+    "1_TABLE_STATE": {
+      "t1": false,
+      "t10": false,
+      "t2": false,
+      "t3": false,
+      "t4": false,
+      "t5": false,
+      "t6": false,
+      "t7": false,
+      "t8": false,
+      "t9": false
+    },
+    "2_ORDER_STATE": {
+      "t1": {
+        "01_mill": 0,
+        "03_bibim": 0,
+        "05_mandoo": 0,
+        "10_sojoo": 0,
+        "11_beer": 0,
+        "12_soda": 0,
+        "17_temp_id": "1742373866936",
+        "18_coke": 0,
+        "19_sidar": 0,
+        "20_fanta": 0
+      },
+      "t2": {
+        "01_mill": 0,
+        "03_bibim": 0,
+        "05_mandoo": 0,
+        "10_sojoo": 0,
+        "11_beer": 0,
+        "12_soda": 0,
+        "17_temp_id": "1742373866936",
+        "18_coke": 0,
+        "19_sidar": 0,
+        "20_fanta": 0
+      },
+      "t3": {
+        "01_mill": 0,
+        "03_bibim": 0,
+        "05_mandoo": 0,
+        "10_sojoo": 0,
+        "11_beer": 0,
+        "12_soda": 0,
+        "17_temp_id": "1742373866936",
+        "18_coke": 0,
+        "19_sidar": 0,
+        "20_fanta": 0
+      },
+      "t4": {
+        "01_mill": 0,
+        "03_bibim": 0,
+        "05_mandoo": 0,
+        "10_sojoo": 0,
+        "11_beer": 0,
+        "12_soda": 0,
+        "17_temp_id": "1742373866936",
+        "18_coke": 0,
+        "19_sidar": 0,
+        "20_fanta": 0
+      },
+      "t5": {
+        "01_mill": 0,
+        "03_bibim": 0,
+        "05_mandoo": 0,
+        "10_sojoo": 0,
+        "11_beer": 0,
+        "12_soda": 0,
+        "17_temp_id": "1742373866936",
+        "18_coke": 0,
+        "19_sidar": 0,
+        "20_fanta": 0
+      },
+      "t6": {
+        "01_mill": 0,
+        "03_bibim": 0,
+        "05_mandoo": 0,
+        "10_sojoo": 0,
+        "11_beer": 0,
+        "12_soda": 0,
+        "17_temp_id": "1742373866936",
+        "18_coke": 0,
+        "19_sidar": 0,
+        "20_fanta": 0
+      },
+      "t7": {
+        "01_mill": 0,
+        "03_bibim": 0,
+        "05_mandoo": 0,
+        "10_sojoo": 0,
+        "11_beer": 0,
+        "12_soda": 0,
+        "17_temp_id": "1742373866936",
+        "18_coke": 0,
+        "19_sidar": 0,
+        "20_fanta": 0
+      },
+      "t8": {
+        "01_mill": 0,
+        "03_bibim": 0,
+        "05_mandoo": 0,
+        "10_sojoo": 0,
+        "11_beer": 0,
+        "12_soda": 0,
+        "17_temp_id": "1742373866936",
+        "18_coke": 0,
+        "19_sidar": 0,
+        "20_fanta": 0
+      },
+      "t9": {
+        "01_mill": 0,
+        "03_bibim": 0,
+        "05_mandoo": 0,
+        "10_sojoo": 0,
+        "11_beer": 0,
+        "12_soda": 0,
+        "17_temp_id": "1742373866936",
+        "18_coke": 0,
+        "19_sidar": 0,
+        "20_fanta": 0
+      }
+    },
+    "4_SERVER": {
+      "drinks": {
+        "beer": 0,
+        "call": false,
+        "cidar": 0,
+        "coke": 0,
+        "fanta": 0,
+        "sojoo": 0,
+        "tableNumber": 1
+      },
+      "number": 8,
+      "table_call": false
+    },
+    "6_OUT_MANDOO": false,
+    "7_OUT_SAGOL": true,
+    "8_STOP_ORDER": {
+      "is_stop": false,
+      "message": "",
+      "time": 0
+    }
+  },
+  "2_KITCHEN": {
+    "1_alarm": true
+  },
+  "2_ORDER_STATE": {
+    "t1": {
+      "1742285508987": {
+        "01_mill": 1,
+        "16_table_number": "1",
+        "17_temp_id": "1742285508987",
+        "status": "new",
+        "time": 1742285508987
+      },
+      "1742285570788": {
+        "05_mandoo": 1,
+        "16_table_number": "1",
+        "17_temp_id": "1742285570788",
+        "status": "add",
+        "time": 1742285570788
+      }
+    }
+  }
+}

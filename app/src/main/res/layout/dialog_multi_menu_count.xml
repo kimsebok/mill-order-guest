@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="600dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="50dp"
+    android:background="@drawable/dialog_background"
+    android:clipToPadding="false">
+
+    <TextView
+        android:id="@+id/menuTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="메뉴"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:textSize="40sp"
+        android:fontFamily="@font/nanum_gothic_extra_bold"
+        android:layout_marginBottom="50dp"/>
+
+    <LinearLayout
+        android:id="@+id/menuItemsContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- 동적으로 추가될 메뉴 아이템들 -->
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="50dp">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnCancel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="취소"
+            android:textColor="@color/white"
+            android:textSize="45sp"
+            android:fontFamily="@font/nanum_gothic_bold"
+            android:padding="10dp"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/rounded_button"
+            android:backgroundTint="@color/gray"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnConfirm"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="확인"
+            android:textColor="@color/white"
+            android:textSize="45sp"
+            android:padding="10dp"
+            android:background="@drawable/rounded_button"
+            android:backgroundTint="@color/black"
+            android:fontFamily="@font/nanum_gothic_extra_bold"
+            android:layout_marginStart="10dp"/>
+    </LinearLayout>
+
+</LinearLayout>
