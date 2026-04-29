@@ -63,6 +63,7 @@ public class MainActivity extends AppCompatActivity implements WifiManager.OnWif
     private WifiManager wifiManager;
     private TableManager tableManager;
     private OrderManager orderManager;
+    private AppUpdateManager appUpdateManager;
     private AppAlarmManager appAlarmManager;
     private Handler timeCheckHandler;
     private ValueEventListener mandooStateListener;
@@ -93,6 +94,8 @@ public class MainActivity extends AppCompatActivity implements WifiManager.OnWif
         setupInfoOverlayListener();
         setupMandooStateListener();
         resetInitialState();
+        appUpdateManager = new AppUpdateManager(this);
+        appUpdateManager.checkForUpdatesOnLaunch();
         
         // 최초 실행 시 알람 설정
         if (appAlarmManager != null) {
@@ -766,6 +769,11 @@ public class MainActivity extends AppCompatActivity implements WifiManager.OnWif
         // OrderManager 정리
         if (orderManager != null) {
             orderManager.cleanup();
+        }
+
+        // 업데이트 리소스 정리
+        if (appUpdateManager != null) {
+            appUpdateManager.cleanup();
         }
         
         // Firebase 리스너 제거
